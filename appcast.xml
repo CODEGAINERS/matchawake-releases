@@ -8,7 +8,7 @@
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/CODEGAINERS/matchawake-releases/releases/download/v1.2.2/matchawake-1.2.2.zip" length="54910556" type="application/octet-stream" sparkle:edSignature="vK6L+tVAXvT4qK/HYm26DERU1q4XsCRTixgGY6mXUH4DlPIxW5rgLGodXnho8ZUuxX25yfW0DqU59ZVo7kYODA=="/>
+            <enclosure url="https://github.com/CODEGAINERS/matchawake-releases/releases/download/v1.2.2/matchawake-1.2.2.zip" length="54895525" type="application/octet-stream" sparkle:edSignature="CyUeiNazDeRP9SXcJ2kq1MPKLTt1UuKco1JVs1P/ogc5nq+oF7845X0a1FEtbOJU9Fty6HgiPTlmu7YyCvbHAQ=="/>
         </item>
         <item>
             <title>1.2.1</title>
